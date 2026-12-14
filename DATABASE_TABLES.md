@@ -1,4 +1,5 @@
-```create table if not exists public.users (
+```
+create table if not exists public.users (
   id integer generated always as identity primary key,
   full_name varchar(128) not null,
   birthday_date date not null
@@ -20,7 +21,7 @@ create table if not exists public.daily_track (
   unique (user_id, daily_date)
 );
 
-comment on table public.daily_track is 'Дневная активность';```
+comment on table public.daily_track is 'Дневная активность';
 
 comment on column public.daily_track.user_id is 'ID пользователя';
 comment on column public.daily_track.daily_date is 'Дата';
@@ -28,3 +29,4 @@ comment on column public.daily_track.steps is 'Шаги';
 comment on column public.daily_track.calories is 'Калории';
 comment on column public.daily_track.sleep_time is 'Время сна (в секундах)';
 comment on column public.daily_track.avg_pulse is 'Средний пульс';
+```
