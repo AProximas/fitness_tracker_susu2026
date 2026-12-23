@@ -17,17 +17,17 @@ npm run dev
 
 ## Структура
 
-fitness.sql    — схема БД и API-функции  
-frontend/      — веб-интерфейс
+fitness.sql    - схема БД и API-функции  
+frontend/      - веб-интерфейс
 
 ## БД
 Схемы auth и public:
 
--- auth.users — профили (id, full_name, birthday_date, login, role, pass_hash)  
--- public.daily_track — активность по дням (steps, calories, sleep_time, avg_pulse), UNIQUE(user_id, daily_date)  
--- public.pulse_measurement — замеры пульса (measured_at, pulse)  
--- public.user_tasks — цели (steps, calories, sleep_time), индекс user_tasks_user_id_key  
--- public.age_limit — возрастные пороги (age_min, age_max, pulse_limit)  
+- auth.users - профили (id, full_name, birthday_date, login, role, pass_hash)  
+- public.daily_track - активность по дням (steps, calories, sleep_time, avg_pulse), UNIQUE(user_id, daily_date)  
+- public.pulse_measurement - замеры пульса (measured_at, pulse)  
+- public.user_tasks - цели (steps, calories, sleep_time), индекс user_tasks_user_id_key  
+- public.age_limit - возрастные пороги (age_min, age_max, pulse_limit)  
 
 ## API
 PL/pgSQL-функции: регистрация/авторизация, дневная активность, замеры пульса, цели, возрастные пороги, анализ пульса, выборка за период.
