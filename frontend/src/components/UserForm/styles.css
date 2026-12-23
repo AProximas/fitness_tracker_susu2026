@@ -1,0 +1,52 @@
+.user-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 4px 0;
+}
+
+.user-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.user-form-container .label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.user-form-container .label-error {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #dc3545;
+}
+
+.user-form-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-size: 0.925rem;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.user-form-input::placeholder {
+  color: #9ca3af;
+}
+
+.user-form-input:hover {
+  border-color: rgba(15, 23, 42, 0.25);
+}
+
+.user-form-input:focus {
+  border-color: #5ed4ff;
+  box-shadow: 0 0 0 3px rgba(94, 212, 255, 0.25);
+}
