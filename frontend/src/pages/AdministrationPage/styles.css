@@ -1,0 +1,145 @@
+.main-container .dict-section {
+  width: 20%;
+}
+
+.main-container .values-section {
+  width: 50%;
+}
+
+.dictionary-values__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.dictionary-values__header h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0b2e3f;
+}
+
+.dictionary-values__header .base-button {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 10px;
+  background-color: #d1f2fd;
+  color: #0b2e3f;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.dictionary-values__header .base-button:hover:not(:disabled) {
+  background-color: #b3ebff;
+}
+
+.dictionary-values__table {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dictionary-values__modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dictionary-values__input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-size: 0.925rem;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dictionary-values__input:hover {
+  border-color: rgba(15, 23, 42, 0.25);
+}
+
+.dictionary-values__input:focus {
+  border-color: #5ed4ff;
+  box-shadow: 0 0 0 3px rgba(94, 212, 255, 0.25);
+}
+
+.dictionary-values__modal-body .label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.dictionary-values__modal-body .label-error {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #dc3545;
+}
+
+.dictionary-values__modal-body .save-error {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background-color: rgba(220, 53, 69, 0.08);
+  color: #b02a37;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.dictionary-values__modal-body .edit-buttons-section {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.edit-role-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.edit-role-field .label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.edit-role-field .label-error {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #dc3545;
+}
+
+.edit-role-select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-size: 0.925rem;
+  outline: none;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.edit-role-select:hover {
+  border-color: rgba(15, 23, 42, 0.25);
+}
+
+.edit-role-select:focus {
+  border-color: #5ed4ff;
+  box-shadow: 0 0 0 3px rgba(94, 212, 255, 0.25);
+}

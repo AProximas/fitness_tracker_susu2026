@@ -1,0 +1,93 @@
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  margin: 16px 30px;
+  padding: 16px 28px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #b3ebff 0%, #8edcff 100%);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.header-container h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  color: #0b2e3f;
+  white-space: nowrap;
+}
+
+.header-container .user-panel {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+}
+
+.header-container .user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.25;
+  text-align: right;
+}
+
+.header-container .user-login {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #2c6d89;
+}
+
+.header-container .user-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0b2e3f;
+}
+
+.header-container .user-role {
+  font-size: 0.75rem;
+  color: #3b7e99;
+  background: rgba(255, 255, 255, 0.55);
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-top: 2px;
+}
+
+.header-container .panel-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-container .panel-buttons button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #0b2e3f;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  transition:
+    background 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+.header-container .panel-buttons button:hover {
+  background: #f2fbff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+  transform: translateY(-1px);
+}
+
+.header-container .panel-buttons button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}

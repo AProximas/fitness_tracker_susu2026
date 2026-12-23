@@ -1,0 +1,35 @@
+.footer-container {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 35px;
+  margin-top: auto;
+  background-color: rgba(167, 229, 255, 0.25);
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.footer-container .card {
+  width: 100%;
+  max-width: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.footer-container h5 {
+  margin: 0;
+  padding: 0;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #4b5563;
+  white-space: nowrap;
+}

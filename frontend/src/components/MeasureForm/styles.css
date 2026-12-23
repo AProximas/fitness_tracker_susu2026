@@ -1,0 +1,46 @@
+.measure-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+}
+
+.measure-form-container label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.measure-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-size: 0.9rem;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.measure-input:hover {
+  border-color: rgba(15, 23, 42, 0.25);
+}
+
+.measure-input:focus {
+  border-color: #5ed4ff;
+  box-shadow: 0 0 0 3px rgba(94, 212, 255, 0.25);
+}
+
+.measure-form-container .label-error {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #dc3545;
+  line-height: 1.3;
+}
