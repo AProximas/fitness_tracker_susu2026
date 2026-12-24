@@ -9,12 +9,10 @@ export const getMeasures = async ({
   sort = { field: "id", direction: "asc" },
   filters = {},
 } = {}) => {
-  // возраст растёт при убывании даты рождения, поэтому для age направление переворачивается
-  //const field = sort.field === "age" ? "measured_at" : sort.field;
-  //const direction = sort.field === "age" ? { asc: "desc", desc: "asc" }[sort.direction] : sort.direction;
 
   const params = new URLSearchParams({
     select: measuresFields,
+    user_id: `eq.${getUserId()}`,
     order: `${sort.field}.${sort.direction}`,
     limit: amount,
     offset: (page - 1) * amount,

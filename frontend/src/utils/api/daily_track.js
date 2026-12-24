@@ -4,7 +4,10 @@ const dailyRoute = apiAddress + "/daily_track";
 const dailyFields = "id,user_id,daily_date,steps,calories,sleep_time,avg_pulse";
 
 export const getDaily = async (date) => {
-  const params = new URLSearchParams({ daily_date: `eq.${date}`, select: dailyFields });
+  const params = new URLSearchParams({ 
+    daily_date: `eq.${date}`,
+    user_id: `eq.${getUserId()}`,
+    select: dailyFields });
 
   const res = await fetch(`${dailyRoute}?${params}`, { headers: { Authorization: `Bearer ${getToken()}` } });
 
@@ -18,7 +21,11 @@ export const getDaily = async (date) => {
 };
 
 export const getDailyRange = async (from, to) => {
-  const params = new URLSearchParams({ daily_date: `gte.${from}`, select: dailyFields, order: "daily_date.asc" });
+  const params = new URLSearchParams({ 
+    daily_date: `gte.${from}`, 
+    user_id: `eq.${getUserId()}`,
+    select: dailyFields, 
+    order: "daily_date.asc" });
   params.append("daily_date", `lte.${to}`);
 
   const res = await fetch(`${dailyRoute}?${params}`, { headers: { Authorization: `Bearer ${getToken()}` } });
